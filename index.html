@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <meta name="description"
+        content="Avichal Shukla — iOS Developer | Portfolio showcasing native iPhone apps, Swift expertise, SwiftUI skills, and 2+ years of mobile development experience">
+    <meta name="keywords"
+        content="iOS Developer, Swift Developer, SwiftUI, UIKit, iPhone App Development, Mobile Developer, Xcode, CEDCOSS">
+    <meta name="author" content="Avichal Shukla">
+    <title>Avichal Shukla — iOS Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home">Build with Avichal<span class="logo-dot">.</span></a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="mailto:shuavi710500@gmail.com?subject=iOS%20Development%20Opportunity%20%E2%80%93%20Avichal%20Shukla&body=Hi%20Avichal%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I%27m%20impressed%20with%20your%20iOS%20development%20skills%20and%20Swift%20expertise.%0A%0AWe%20have%20an%20exciting%20opportunity%3A%0A%0A%F0%9F%92%BC%20Role%3A%20%5BJob%20Title%5D%0A%F0%9F%8F%A2%20Company%3A%20%5BCompany%20Name%5D%0A%F0%9F%93%8D%20Location%3A%20%5BLocation%20%2F%20Remote%5D%0A%F0%9F%92%B0%20Compensation%3A%20%5BSalary%20Range%5D%0A%0ALooking%20forward%20to%20connecting%21%0A%0ABest%20Regards"
+                    class="hire-me-btn" id="hire-me-btn" aria-label="Hire Me">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Hire Me</span>
+                </a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                    <span class="theme-label">Dark</span>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting"><span id="typing-text"></span><span class="typing-cursor">|</span></p>
+                    <h1 class="hero-title">Avichal Shukla</h1>
+                    <h2 class="hero-subtitle">iOS Developer</h2>
+                    <p class="hero-description">
+                        Crafting elegant, high-performance native iOS applications with Swift and SwiftUI.
+                        Turning creative ideas into seamless App Store experiences.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-eye"></i>
+                            <span class="stat-number" id="visitor-count">Loading...</span>
+                            <span class="stat-label">Visitors</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fab fa-apple"></i>
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Years iOS Dev</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-code-branch"></i>
+                            <span class="stat-number">1</span>
+                            <span class="stat-label">Project</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </a>
+                        <a href="https://drive.google.com/file/d/12ba0WmJBaS1XLh0vrdJzIFjNc5EiOtPh/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="download-resume">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/avichal-shukla-3227aa1aa/" target="_blank"
+                            aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Avichal-Shukla" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:shuavi710500@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="floating-card card-1">
+                            <i class="fab fa-swift"></i>
+                            <span>Swift</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>SwiftUI</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-hammer"></i>
+                            <span>Xcode</span>
+                        </div>
+                        <div class="floating-card card-4">
+                            <i class="fas fa-layer-group"></i>
+                            <span>UIKit</span>
+                        </div>
+                        <img src="images/profile.png" alt="Avichal Shukla — iOS Developer" id="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get To Know</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm an iOS Developer at <strong>CEDCOSS Technologies Pvt. Ltd.</strong>, passionate about
+                        crafting beautiful, performant native iOS experiences using Swift and SwiftUI.
+                    </p>
+                    <p>
+                        With over 2 years of hands-on experience building iOS applications, I specialize in writing
+                        clean, maintainable Swift code and implementing modern Apple frameworks. I thrive on turning
+                        complex problems into intuitive, pixel-perfect interfaces that users love.
+                    </p>
+                    <p>
+                        My passion for Apple's ecosystem drives me to stay at the cutting edge of iOS development —
+                        from mastering the latest SwiftUI APIs to building robust architectures like MVVM and Clean
+                        Architecture that scale with growing product needs.
+                    </p>
+
+                    <div class="skills-section">
+                        <h3>Technical Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h4><i class="fab fa-apple"></i> iOS &amp; Apple</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Swift</span>
+                                    <span class="skill-tag">Cocoa Touch</span>
+                                    <span class="skill-tag">UIKit</span>
+                                    <span class="skill-tag">SwiftUI</span>
+                                    <span class="skill-tag">Xcode</span>
+                                    <span class="skill-tag">Instruments</span>
+                                    <span class="skill-tag">TestFlight</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h4><i class="fas fa-sitemap"></i> Architecture</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">MVVM</span>
+                                    <span class="skill-tag">MVC</span>
+                                    <span class="skill-tag">Clean Architecture</span>
+                                    <span class="skill-tag">Repository Pattern</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h4><i class="fas fa-plug"></i> APIs &amp; Backend</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">REST APIs</span>
+                                    <span class="skill-tag">URLSession</span>
+                                    <span class="skill-tag">Firebase</span>
+                                    <span class="skill-tag">JSON / Codable</span>
+                                    <span class="skill-tag">GraphQL</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h4><i class="fas fa-tools"></i> Tools &amp; Workflow</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Git</span>
+                                    <span class="skill-tag">GitHub</span>
+                                    <span class="skill-tag">CocoaPods</span>
+                                    <span class="skill-tag">Swift Package Manager</span>
+                                    <span class="skill-tag">Jira</span>
+                                    <span class="skill-tag">Figma</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Career Journey</span>
+                <h2 class="section-title">Professional Experience</h2>
+            </div>
+            <div class="exp-cards-wrapper">
+                <!-- CEDCOSS Technologies -->
+                <div class="exp-card exp-card--current">
+                    <div class="exp-card-header">
+                        <div class="exp-icon-wrap">
+                            <i class="fab fa-apple"></i>
+                        </div>
+                        <span class="exp-badge exp-badge--active">Current</span>
+                    </div>
+                    <div class="exp-card-body">
+                        <h3 class="exp-role">iOS Developer</h3>
+                        <span class="exp-company">CEDCOSS Technologies Pvt. Ltd.</span>
+                        <div class="exp-meta">
+                            <span><i class="fas fa-calendar-alt"></i> Dec 2023 – Present</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Lucknow, India</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Developed and shipped production-ready iOS applications using Swift and SwiftUI</li>
+                            <li>Architected scalable app modules following MVVM and Clean Architecture patterns</li>
+                            <li>Integrated RESTful APIs, Firebase services, and third-party SDKs into native iOS apps</li>
+                            <li>Collaborated with cross-functional teams to deliver pixel-perfect UI from Figma designs</li>
+                        </ul>
+                    </div>
+                    <div class="exp-card-footer">
+                        <span class="exp-tech-pill">Swift</span>
+                        <span class="exp-tech-pill">UIKit</span>
+                        <span class="exp-tech-pill">Firebase</span>
+                        <span class="exp-tech-pill">GraphQL</span>
+                    </div>
+                </div>
+
+                <!-- Learning & Foundation -->
+                <div class="exp-card exp-card--training">
+                    <div class="exp-card-header">
+                        <div class="exp-icon-wrap exp-icon-wrap--training">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span class="exp-badge">Foundation</span>
+                    </div>
+                    <div class="exp-card-body">
+                        <h3 class="exp-role">iOS Development Journey</h3>
+                        <span class="exp-company">Self-Learning &amp; Apple Developer Resources</span>
+                        <div class="exp-meta">
+                            <span><i class="fas fa-calendar-alt"></i> Dec 2023 – Present</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Lucknow, India</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Mastered Swift through Apple's official documentation and hands-on projects</li>
+                            <li>Built multiple personal iOS apps spanning UIKit and SwiftUI frameworks</li>
+                            <li>Studied Apple's Human Interface Guidelines to build intuitive, Apple-first UX</li>
+                            <li>Deep-dived into concurrency, memory management, and Swift async/await</li>
+                        </ul>
+                    </div>
+                    <div class="exp-card-footer">
+                        <span class="exp-tech-pill">Swift</span>
+                        <span class="exp-tech-pill">UIKit</span>
+                        <span class="exp-tech-pill">Foundation</span>
+                        <span class="exp-tech-pill">Xcode</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-showcase">
+                <div class="showcase-card">
+                    <div class="showcase-image-panel">
+                        <div class="showcase-number">01</div>
+                        <div class="showcase-visual">
+                            <img src="images/swiftnewz.png" alt="SwiftNewz App Icon" class="showcase-app-icon">
+                            <div class="visual-screen-glow"></div>
+                        </div>
+                        <div class="showcase-image-overlay">
+                            <span class="showcase-category"><i class="fab fa-apple"></i> Native iOS App</span>
+                        </div>
+                    </div>
+                    <div class="showcase-content-panel">
+                        <h3 class="showcase-title">SwiftNewz<br><span>iOS Application</span></h3>
+                        <p class="showcase-desc">A modern, lightweight news reader designed for speed and simplicity. Built entirely with SwiftUI, it provides a seamless browsing experience so you can focus on the stories that matter.</p>
+                        <div class="showcase-highlights">
+                            <div class="highlight-stat">
+                                <span class="highlight-val">Swift</span>
+                                <span class="highlight-key">Language</span>
+                            </div>
+                            <div class="highlight-stat">
+                                <span class="highlight-val">SwiftUI</span>
+                                <span class="highlight-key">Framework</span>
+                            </div>
+                            <div class="highlight-stat">
+                                <span class="highlight-val">MVVM</span>
+                                <span class="highlight-key">Architecture</span>
+                            </div>
+                        </div>
+                        <div class="showcase-tech">
+                            <span class="tech-tag">Swift</span>
+                            <span class="tech-tag">SwiftUI</span>
+                            <span class="tech-tag">Foundation</span>
+                            <span class="tech-tag">MVVM</span>
+                        </div>
+                        <div class="showcase-cta">
+                            <a href="#contact" class="showcase-btn-primary"><i class="fas fa-info-circle"></i> Learn More</a>
+                            <a href="https://github.com/Avichal-Shukla/SwiftNewz_SwiftUI_IOS" target="_blank"
+                                class="showcase-btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new iOS projects, exciting opportunities, or just a good tech
+                        conversation about Apple's ecosystem!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:shuavi710500@gmail.com">shuavi710500@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Lucknow, Uttar Pradesh, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/avichal-shukla-3227aa1aa/"
+                                    target="_blank">Connect with me</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links-contact">
+                        <a href="https://www.linkedin.com/in/avichal-shukla-3227aa1aa/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Avichal-Shukla" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="mailto:shuavi710500@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Appleseed">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required placeholder="hello@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required
+                            placeholder="iOS Development Opportunity">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Tell me about your project or opportunity..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Column -->
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <h3>Avichal Shukla<span class="logo-dot">.</span></h3>
+                        <p>iOS Developer</p>
+                    </div>
+                    <p class="footer-tagline">
+                        Building beautiful, performant native iOS apps with Swift and SwiftUI.
+                        Passionate about Apple's ecosystem and exceptional user experiences.
+                    </p>
+                    <div class="footer-apple-badge">
+                        <i class="fab fa-apple"></i>
+                        <span>iOS Developer · Swift</span>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Expertise -->
+                <div class="footer-section">
+                    <h4>Expertise</h4>
+                    <div class="footer-links">
+                        <a href="#projects">Native iOS Apps</a>
+                        <a href="#projects">Swift &amp; SwiftUI</a>
+                        <a href="#projects">UIKit Development</a>
+                        <a href="#projects">App Architecture</a>
+                        <a href="#projects">API Integration</a>
+                        <a href="#projects">Core Data</a>
+                    </div>
+                </div>
+
+                <!-- Connect -->
+                <div class="footer-section">
+                    <h4>Connect With Me</h4>
+                    <div class="footer-contact-info">
+                        <div class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:shuavi710500@gmail.com">shuavi710500@gmail.com</a>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Lucknow, Uttar Pradesh, India</span>
+                        </div>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/avichal-shukla-3227aa1aa/" target="_blank"
+                            class="linkedin" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Avichal-Shukla" target="_blank" class="github"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:shuavi710500@gmail.com" class="email" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 Avichal Shukla. All rights reserved.
+                    <span>|</span>
+                    Built with <i class="fas fa-heart"></i> for
+                    <i class="fab fa-apple"></i> Apple's Ecosystem
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Typing Animation Script -->
+    <script>
+        const typingText = document.getElementById('typing-text');
+        const phrases = [
+            "Hello, I'm",
+            "Let's build,",
+            "Welcome! I'm",
+            "Hey there, I'm"
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typingSpeed = 100;
+
+        function typeEffect() {
+            const currentPhrase = phrases[phraseIndex];
+
+            if (isDeleting) {
+                typingText.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+                typingSpeed = 50;
+            } else {
+                typingText.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+                typingSpeed = 100;
+            }
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typingSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typingSpeed = 500;
+            }
+
+            setTimeout(typeEffect, typingSpeed);
+        }
+
+        document.addEventListener('DOMContentLoaded', typeEffect);
+    </script>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        // Initialize EmailJS with your public key
+        emailjs.init('J6W3kocIj32Xan7UU');
+    </script>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
