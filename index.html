@@ -29,6 +29,7 @@
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#featured-apps" class="nav-link">Client work</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
@@ -70,19 +71,19 @@
                     </p>
                     <div class="hero-stats">
                         <div class="stat-item">
-                            <i class="fas fa-eye"></i>
-                            <span class="stat-number" id="visitor-count">Loading...</span>
-                            <span class="stat-label">Visitors</span>
+                            <i class="fas fa-mobile-alt"></i>
+                            <span class="stat-number" id="apps-count" data-target="10">0+</span>
+                            <span class="stat-label">Production Apps</span>
                         </div>
                         <div class="stat-item">
                             <i class="fab fa-apple"></i>
-                            <span class="stat-number">2+</span>
+                            <span class="stat-number" id="years-exp">3+</span>
                             <span class="stat-label">Years iOS Dev</span>
                         </div>
                         <div class="stat-item">
                             <i class="fas fa-code-branch"></i>
-                            <span class="stat-number">1</span>
-                            <span class="stat-label">Project</span>
+                            <span class="stat-number" id="github-repos">—</span>
+                            <span class="stat-label">GitHub Repos</span>
                         </div>
                     </div>
                     <div class="hero-buttons">
@@ -151,7 +152,7 @@
                         crafting beautiful, performant native iOS experiences using Swift and SwiftUI.
                     </p>
                     <p>
-                        With over 2 years of hands-on experience building iOS applications, I specialize in writing
+                        With over <span id="years-text">3</span> years of hands-on experience building iOS applications, I specialize in writing
                         clean, maintainable Swift code and implementing modern Apple frameworks. I thrive on turning
                         complex problems into intuitive, pixel-perfect interfaces that users love.
                     </p>
@@ -283,6 +284,80 @@
             </div>
         </div>
     </section>
+    
+    <!-- Featured Apps Section -->
+    <section id="featured-apps" class="featured-apps section">
+        <div class="container">
+            <div class="section-header featured-apps-header">
+                <span class="section-tag">Client Work</span>
+                <h2 class="section-title">App Showcase</h2>
+                <p class="featured-apps-subtitle">
+                    A sliding showcase of production iOS applications I built for clients.
+                </p>
+            </div>
+
+
+            <div class="featured-apps-card">
+                <!-- Top Content Area -->
+                <div class="featured-apps-top">
+                    <p class="fapp-category" id="fapp-category">iOS</p>
+
+                    <div class="fapp-text-stage">
+                        <div class="fapp-text-content" id="fapp-text-content">
+                            <h3 class="fapp-app-title" id="fapp-app-title">App Name 1</h3>
+                            <p class="fapp-app-tagline" id="fapp-app-tagline">Short app tagline goes here</p>
+                            <p class="fapp-app-desc" id="fapp-app-desc">
+                                Production iOS features built with Swift, UIKit, SwiftUI, REST API integrations, and optimized user flows.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="fapp-tags" id="fapp-tags"></div>
+
+                    <!-- Carousel Controls -->
+                    <div class="fapp-controls">
+                        <button type="button" class="fapp-nav-btn" id="fa-prev-btn" aria-label="Previous featured app">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+
+                        <div class="fapp-dots" id="fapp-dots" role="tablist" aria-label="Featured apps slides"></div>
+
+                        <button type="button" class="fapp-nav-btn" id="fa-next-btn" aria-label="Next featured app">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bottom 3-Phone Mockup Stage -->
+                <div class="fapp-stage">
+                    <div class="fapp-stage-glow"></div>
+                    <div class="fapp-phones-wrapper" id="fapp-phones-wrapper">
+                        <!-- Left Phone -->
+                        <div class="fapp-phone fapp-phone--left">
+                            <div class="fapp-phone-frame">
+                                <div class="fapp-phone-screen" id="fa-screen-left"></div>
+                            </div>
+                        </div>
+
+                        <!-- Right Phone -->
+                        <div class="fapp-phone fapp-phone--right">
+                            <div class="fapp-phone-frame">
+                                <div class="fapp-phone-screen" id="fa-screen-right"></div>
+                            </div>
+                        </div>
+
+                        <!-- Center Phone -->
+                        <div class="fapp-phone fapp-phone--center">
+                            <div class="fapp-phone-frame">
+                                <div class="fapp-phone-screen" id="fa-screen-center"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
     <!-- Projects Section -->
     <section id="projects" class="projects section">
@@ -417,7 +492,7 @@
                         <p>iOS Developer</p>
                     </div>
                     <p class="footer-tagline">
-                        Building beautiful, performant native iOS apps with Swift and SwiftUI.
+                        Building effective, performant native iOS apps with Swift and SwiftUI.
                         Passionate about Apple's ecosystem and exceptional user experiences.
                     </p>
                     <div class="footer-apple-badge">
@@ -496,7 +571,7 @@
         const typingText = document.getElementById('typing-text');
         const phrases = [
             "Hello, I'm",
-            "Let's build,",
+            "Let's build with,",
             "Welcome! I'm",
             "Hey there, I'm"
         ];
